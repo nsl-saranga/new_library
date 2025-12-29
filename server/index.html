@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multer Test</title>
+</head>
+<body>
+  <h2>Upload a file</h2>
+
+  <form action="/upload"
+        method="POST"
+        enctype="multipart/form-data">
+
+    <input type="file" name="file" />
+    <br><br>
+
+    <input type="text" name="username" placeholder="Your name" />
+    <br><br>
+
+    <!-- <input type="file" name="photos" multiple />
+
+    <br><br> -->
+
+    <button type="submit">Upload</button>
+  </form>
+</body>
+</html>
